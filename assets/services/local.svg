@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680">
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e3e3e3"/><stop offset="1" stop-color="#ababab"/></linearGradient></defs>
+<rect width="1000" height="680" fill="url(#bg)"/>
+<circle cx="820" cy="120" r="110" fill="#fff" opacity=".28"/>
+<rect x="320" y="210" width="360" height="260" rx="24" fill="#4c4c4c" stroke="#8d8d8d" stroke-width="6"/><path d="M385 285H615M385 340H615M385 395H540" stroke="#bcbcbc" stroke-width="14" stroke-linecap="round"/>
+<rect x="55" y="525" width="890" height="105" rx="18" fill="#2b2b2b" opacity=".9"/>
+<text x="80" y="565" font-family="Arial" font-size="31" font-weight="700" fill="#fff">Local Transport</text>
+<text x="80" y="600" font-family="Arial" font-size="13" font-weight="700" letter-spacing="3" fill="#d0d0d0">LOCAL · JESSELLOD TRANSPORT</text>
+</svg>

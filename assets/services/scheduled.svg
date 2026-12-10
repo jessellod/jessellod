@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680">
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e3e3e3"/><stop offset="1" stop-color="#ababab"/></linearGradient></defs>
+<rect width="1000" height="680" fill="url(#bg)"/>
+<circle cx="820" cy="120" r="110" fill="#fff" opacity=".28"/>
+<rect x="275" y="285" width="360" height="150" rx="15" fill="#4b4b4b" stroke="#878787" stroke-width="6"/><rect x="635" y="325" width="150" height="110" rx="12" fill="#555" stroke="#878787" stroke-width="6"/><circle cx="380" cy="470" r="50" fill="#2f2f2f" stroke="#aaa" stroke-width="10"/><circle cx="690" cy="470" r="50" fill="#2f2f2f" stroke="#aaa" stroke-width="10"/>
+<rect x="55" y="525" width="890" height="105" rx="18" fill="#2b2b2b" opacity=".9"/>
+<text x="80" y="565" font-family="Arial" font-size="31" font-weight="700" fill="#fff">Scheduled Transport</text>
+<text x="80" y="600" font-family="Arial" font-size="13" font-weight="700" letter-spacing="3" fill="#d0d0d0">SCHEDULED · JESSELLOD TRANSPORT</text>
+</svg>

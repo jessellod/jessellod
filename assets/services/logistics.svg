@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680">
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e3e3e3"/><stop offset="1" stop-color="#ababab"/></linearGradient></defs>
+<rect width="1000" height="680" fill="url(#bg)"/>
+<circle cx="820" cy="120" r="110" fill="#fff" opacity=".28"/>
+<circle cx="500" cy="340" r="140" fill="none" stroke="#9b9b9b" stroke-width="10"/><circle cx="500" cy="340" r="25" fill="#555"/><path d="M500 200V115M500 565V480M360 340H275M725 340H640M405 245L345 185M655 495L595 435M595 245L655 185M345 495L405 435" stroke="#666" stroke-width="12" stroke-linecap="round"/>
+<rect x="55" y="525" width="890" height="105" rx="18" fill="#2b2b2b" opacity=".9"/>
+<text x="80" y="565" font-family="Arial" font-size="31" font-weight="700" fill="#fff">Logistics Support</text>
+<text x="80" y="600" font-family="Arial" font-size="13" font-weight="700" letter-spacing="3" fill="#d0d0d0">LOGISTICS · JESSELLOD TRANSPORT</text>
+</svg>

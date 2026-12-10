@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680">
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e3e3e3"/><stop offset="1" stop-color="#ababab"/></linearGradient></defs>
+<rect width="1000" height="680" fill="url(#bg)"/>
+<circle cx="820" cy="120" r="110" fill="#fff" opacity=".28"/>
+<path d="M260 420L330 340Q365 295 440 285H640Q700 295 760 350L820 405V455H245Z" fill="#4b4b4b" stroke="#757575" stroke-width="6"/><circle cx="385" cy="458" r="48" fill="#2c2c2c" stroke="#aaa" stroke-width="10"/><circle cx="700" cy="458" r="48" fill="#2c2c2c" stroke="#aaa" stroke-width="10"/>
+<rect x="55" y="525" width="890" height="105" rx="18" fill="#2b2b2b" opacity=".9"/>
+<text x="80" y="565" font-family="Arial" font-size="31" font-weight="700" fill="#fff">Vehicle Transport</text>
+<text x="80" y="600" font-family="Arial" font-size="13" font-weight="700" letter-spacing="3" fill="#d0d0d0">VEHICLE · JESSELLOD TRANSPORT</text>
+</svg>
